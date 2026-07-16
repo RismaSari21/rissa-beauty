@@ -28,7 +28,4 @@ Aplikasi dashboard penjualan skincare berbasis **PHP Native + MySQL + Tailwind C
 - Nama Pengguna: `admin`
 - Kata Sandi: `admin123`
 
-## Catatan Desain
-- Warna utama: pink (2 corak — pink tua & pink muda) dipadukan dengan putih.
-- Tampilan desktop & tablet menggunakan menu navigasi horizontal (bukan sidebar).
-- Tampilan mobile menggunakan sidebar tersembunyi yang dapat dibuka/tutup dengan menekan ikon menu (toggle).
+
